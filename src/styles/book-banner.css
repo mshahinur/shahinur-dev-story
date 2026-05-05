@@ -1,0 +1,49 @@
+.book-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: rgba(245, 158, 11, 0.12);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(245, 158, 11, 0.3);
+  padding: 10px 16px;
+  z-index: 999;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.book-banner a {
+  color: #f59e0b;
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.book-banner a:hover {
+  color: #fbbf24;
+  transform: translateY(-1px);
+}
+
+.book-banner a:focus {
+  outline: 2px solid rgba(245, 158, 11, 0.5);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.banner-logo {
+  height: 20px;
+  width: 20px;
+  object-fit: contain;
+  vertical-align: middle;
+}
+
+@media screen and (max-width: 600px) {
+  .book-banner {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
