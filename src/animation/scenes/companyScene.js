@@ -8,36 +8,7 @@
  * ELEMENTS: company logos, corporate environment, desk explosions
  */
 
-/**
- * Creates company logo animations with sequential appearance
- * Each logo draws and then fades away
- */
-export const createCompanyLogoAnimations = (
-  SCENE_TIMING,
-  drawStrokesAndHide
-) => {
-  const [startTime] = SCENE_TIMING.company;
-  const logoAnimations = [];
-
-  // Pre-calculate the drawStrokesAndHide animation to avoid repeated function calls
-  const baseLogoAnimation = { delay: 0, duration: 40, opacity: 0.3 };
-
-  for (let i = 1; i <= 10; i++) {
-    const selector = i === 1 ? "logo1" : `logo${i} *`;
-    const currentDelay = startTime + (i - 1) * 50;
-
-    logoAnimations.push([
-      selector,
-      drawStrokesAndHide(
-        currentDelay,
-        baseLogoAnimation.duration,
-        baseLogoAnimation.opacity
-      ),
-    ]);
-  }
-
-  return logoAnimations;
-};
+export const createCompanyLogoAnimations = () => [];
 
 /**
  * Creates company environment animations

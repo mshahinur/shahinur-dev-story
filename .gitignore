@@ -11,3 +11,5 @@ public
 *.env.test
 *.env.production
 *.env.development.local
+.claude/
+.License

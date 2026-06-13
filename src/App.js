@@ -154,36 +154,6 @@ export default function App() {
     };
   }, []);
 
-  // Development helper for testing fast scroll solution
-  if (process.env.NODE_ENV === "development") {
-    let fastScrollCount = 0;
-    let totalScrollEvents = 0;
-
-    const logFastScroll = () => {
-      fastScrollCount++;
-      // eslint-disable-next-line no-console
-      console.log(`🚀 Fast scroll detected! Count: ${fastScrollCount}`);
-    };
-
-    const logScroll = () => {
-      totalScrollEvents++;
-    };
-
-    window.addEventListener("fastScroll", logFastScroll);
-    window.addEventListener("scroll", logScroll);
-
-    // Expose stats for debugging
-    window.fastScrollStats = {
-      getFastScrollCount: () => fastScrollCount,
-      getTotalScrollCount: () => totalScrollEvents,
-      getConfig: () => FAST_SCROLL_CONFIG,
-      reset: () => {
-        fastScrollCount = 0;
-        totalScrollEvents = 0;
-      },
-    };
-  }
-
   return (
     <>
       <BookBanner />

@@ -74,7 +74,6 @@ export const createDeskExplosionAnimations = (SCENE_TIMING, explodeIt) => {
   const explosionConfigs = [
     ["desklaptop", -100, -10, 1, 0],
     ["deskmonitor1", -100, -200, 1, 10],
-    ["desklogos", -100, -200, 1, 10],
     ["wireframe4", -100, -200, 1, 10],
     ["desktopsource", 0, -300, 1, 15],
     ["deskmonitor2", 0, -300, 1, 15],

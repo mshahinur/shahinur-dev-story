@@ -63,7 +63,7 @@ export default (_, { analyze }) => {
       }),
       ...(isDevelopment
         ? []
-        : [new FaviconsWebpackPlugin("./src/images/logo.png")]),
+        : [new FaviconsWebpackPlugin("./src/images/ababil-tech-logo.png")]),
     ],
     optimization: {
       minimize: !isDevelopment,

@@ -17,9 +17,7 @@
   color: #f59e0b;
   text-decoration: none;
   font-weight: 500;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
+  display: inline-block;
   transition: all 0.2s ease;
 }
 
@@ -32,13 +30,6 @@
   outline: 2px solid rgba(245, 158, 11, 0.5);
   outline-offset: 2px;
   border-radius: 2px;
-}
-
-.banner-logo {
-  height: 20px;
-  width: 20px;
-  object-fit: contain;
-  vertical-align: middle;
 }
 
 @media screen and (max-width: 600px) {

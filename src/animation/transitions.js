@@ -83,6 +83,7 @@ import {
 } from "./scenes/spaceScene";
 import createContactsAnimations from "./scenes/contactsScene";
 import createCoreSceneTransitions from "./scenes/coreSceneTransitions";
+import createBangladeshScene from "./scenes/bangladeshScene";
 
 // Only import debugger in development
 let animationDebugger = null;
@@ -98,6 +99,7 @@ const DURATION = 18000;
  * Times are in milliseconds from animation start
  */
 const SCENE_TIMING = {
+  bangladesh: [0, 800],
   desk: 10,
   freelance: [800, 1200],
   company: [1200, 1600],
@@ -142,6 +144,9 @@ if (process.env.NODE_ENV === "development") {
 const createTransitions = (isPortrait) => {
   // Create all animation groups efficiently using imported scene modules
   const animationGroups = [
+    // Bangladesh origin scene (opening)
+    createBangladeshScene(SCENE_TIMING, display, appearAt),
+
     // Core scene transitions and camera movements
     createCoreSceneTransitions(SCENE_TIMING, isPortrait, disappearAt),
 
@@ -162,7 +167,7 @@ const createTransitions = (isPortrait) => {
     ),
 
     // Company scene animations
-    createCompanyLogoAnimations(SCENE_TIMING, drawStrokesAndHide),
+    createCompanyLogoAnimations(),
     createCompanyEnvironmentAnimations(SCENE_TIMING, display, appearAt),
 
     // Founder scene animations

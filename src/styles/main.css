@@ -336,32 +336,48 @@ body {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  color: #ededed;
+  color: #ffffff;
   font-family: Roboto, sans-serif;
   font-size: 24px;
   z-index: 102;
   font-weight: 300;
   opacity: 0;
   display: none;
-
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 16px;
+  padding: 36px 48px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  max-width: 760px;
+  width: 90%;
+  text-align: center;
 
   p{
-    margin: 0;
+    margin: 0 0 12px 0;
     padding: 0;
-    line-height: 1.5;
+    line-height: 1.6;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
   }
 
   @media screen and (orientation: portrait) {
     width: 90%;
+    font-size: 18px;
+    padding: 28px 24px;
   }
 
 }
 
 #sourceCode{
   max-width: 800px;
+  font-size: 20px;
 
   @media screen and (orientation: portrait) {
     top: 20%;
+    font-size: 16px;
   }
 
 }
@@ -438,4 +454,13 @@ body {
     /* Ensure height is properly calculated */
     height: 100%;
   }
+}
+
+@keyframes bangladesh-hint-pulse {
+  0%, 100% { opacity: 0.85; }
+  50% { opacity: 0.4; }
+}
+
+.bangladesh-hint {
+  animation: bangladesh-hint-pulse 2.4s ease-in-out infinite;
 }

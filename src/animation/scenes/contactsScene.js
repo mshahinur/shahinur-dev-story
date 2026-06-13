@@ -44,10 +44,9 @@ const createContactsAnimations = (
     [
       "contactMe",
       {
-        [contactsStart]: { opacity: 0, display: "block" },
-        [contactsStart + 200]: { opacity: 1, display: "block" },
-        [contactsStart + 900]: { opacity: 1, display: "block" },
-        [contactsStart + 1000]: { opacity: 0, display: "block" },
+        [contactsStart + 2700]: { opacity: 0, display: "block" },
+        [contactsStart + 3000]: { opacity: 1, display: "block" },
+        [18000]: { opacity: 1, display: "block" },
       },
     ],
     [

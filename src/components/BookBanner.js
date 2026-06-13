@@ -1,16 +1,34 @@
 import React, { useState, useEffect } from "react";
-import logo from "../images/ababil-tech-logo.png";
 import "../styles/book-banner.css";
 
 export default function BookBanner() {
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
-    const timer = setTimeout(() => {
-      setIsVisible(true);
-    }, 3000);
+    const BANGLADESH_SCROLL_END = 420;
+    let scrollListener = null;
 
-    return () => clearTimeout(timer);
+    const showBanner = () => {
+      if (window.pageYOffset >= BANGLADESH_SCROLL_END) {
+        setIsVisible(true);
+      } else {
+        scrollListener = () => {
+          if (window.pageYOffset >= BANGLADESH_SCROLL_END) {
+            setIsVisible(true);
+            window.removeEventListener("scroll", scrollListener);
+            scrollListener = null;
+          }
+        };
+        window.addEventListener("scroll", scrollListener, { passive: true });
+      }
+    };
+
+    const timer = setTimeout(showBanner, 3000);
+
+    return () => {
+      clearTimeout(timer);
+      if (scrollListener) window.removeEventListener("scroll", scrollListener);
+    };
   }, []);
 
   if (!isVisible) {
@@ -24,8 +42,7 @@ export default function BookBanner() {
         target="_blank"
         rel="noopener noreferrer"
       >
-        <img src={logo} alt="Ababil Tech" className="banner-logo" />
-        Available for new projects · Let&apos;s talk →
+        Got a problem technology could solve? Let&apos;s figure it out →
       </a>
     </div>
   );

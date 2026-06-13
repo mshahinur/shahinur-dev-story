@@ -1,8 +1,23 @@
 [
   {
+    "start": "0",
+    "end": "120",
+    "text": "Dhaka, Bangladesh."
+  },
+  {
+    "start": "130",
+    "end": "250",
+    "text": "Not Silicon Valley. Not a tech hub."
+  },
+  {
+    "start": "260",
+    "end": "375",
+    "text": "Just a laptop, a Wi-Fi connection, and a decision to figure it out."
+  },
+  {
     "start": "400",
     "end": "700",
-    "text": "My name is Mohammad Shahin."
+    "text": "My name is Mohammad Shahinur Rahman."
   },
   {
     "start": "700",
@@ -17,22 +32,22 @@
   {
     "start": "1200",
     "end": "1400",
-    "text": "Then I taught myself to code."
+    "text": "I didn't wait to feel ready."
   },
   {
     "start": "1600",
     "end": "1800",
-    "text": "And started taking on real clients."
+    "text": "I took on real clients while still learning."
   },
   {
     "start": "2000",
     "end": "2300",
-    "text": "In 2023, I founded Ababil Tech."
+    "text": "In 2023, I was running an agency."
   },
   {
     "start": "2400",
     "end": "2500",
-    "text": "(a one-person agency)"
+    "text": "Full-time student. Researcher. One-person agency."
   },
   {
     "start": "2600",
@@ -47,7 +62,7 @@
   {
     "start": "3400",
     "end": "3700",
-    "text": "It was exhausting. And it taught me everything."
+    "text": "Still learning. Still building. Every single day."
   },
   {
     "start": "3800",
@@ -57,7 +72,7 @@
   {
     "start": "4500",
     "end": "4700",
-    "text": "I spent my final year diving deep into AI."
+    "text": "Academic pressure was at its peak. I restarted anyway."
   },
   {
     "start": "4800",
@@ -87,7 +102,7 @@
   {
     "start": "7000",
     "end": "7300",
-    "text": "...to an automation that saves 10 hours a week."
+    "text": "...to a system that runs your business while you sleep."
   },
   {
     "start": "7300",
@@ -102,7 +117,7 @@
   {
     "start": "7900",
     "end": "8000",
-    "text": "Whatever your business needs — I build it."
+    "text": "Whatever your business needs — I figure it out."
   },
   {
     "start": "8000",
